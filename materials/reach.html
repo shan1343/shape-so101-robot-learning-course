@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reach 과제 평가표</title>
+</head>
+<body>
+<main>
+<h1>Reach 과제 평가표</h1>
+<p><a href="../preview.html">SHAPE 로봇 학습 실습 · SO-101</a></p>
+<p><img src="../artifacts/education_reach_200k_20261105_191839/reach-preview.png" alt="격자 바닥 위 노란 SO-101 로봇팔의 Reach 시뮬레이션 장면" /></p>
+<h2>학습 곡선 읽기</h2>
+<p>왼쪽 그래프의 세로축은 시뮬레이션 성공률이고, 오른쪽은 평균 리턴입니다. 가로축의 같은 학습 시점을 골라 두 그래프의 값을 읽으세요.</p>
+<p><a href="../artifacts/education_reach_200k_20261105_191839/learning-curve.png"><img src="../artifacts/education_reach_200k_20261105_191839/learning-curve.png" alt="학습 시점별 시뮬레이션 성공률과 평균 리턴" /></a></p>
+<table>
+<thead>
+<tr>
+<th>과제</th>
+<th>시뮬레이션 평가값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>150,000스텝에서 두 지표 읽기</td>
+<td>성공률 90% · 평균 리턴 63.22</td>
+</tr>
+<tr>
+<td>175,000스텝에서 두 지표 읽기</td>
+<td>성공률 85% · 평균 리턴 131.88</td>
+</tr>
+<tr>
+<td>두 시점의 변화 비교하기</td>
+<td>성공률은 5%p 낮아졌고 평균 리턴은 높아졌습니다.</td>
+</tr>
+</tbody>
+</table>
+<h2>CSV에서 성공률 읽기</h2>
+<p><a href="../artifacts/education_reach_200k_20261105_191839/learning-curve.csv">CSV</a>의 <code>timesteps</code>가 학습 시점입니다. <code>eval_success_rate</code>는 성공률, <code>eval_mean_return</code>은 평균 리턴입니다. README가 있는 폴더에서 다음 명령을 실행해 두 평가 시점의 성공률을 표와 비교해 보세요.</p>
+<pre><code class="language-sh">python scripts/check_reach.py
+</code></pre>
+<p><a href="../scripts/check_reach.py">CSV 확인 코드</a></p>
+</main>
+</body>
+</html>
