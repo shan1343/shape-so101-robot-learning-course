@@ -2,7 +2,16 @@
 
 서울대 로봇 동아리 SHAPE의 2026년 2학기 Physical AI 교육에서 쓴 하드웨어 실습 자료입니다. 교육생들은 SO-101 로봇팔을 직접 조립한 뒤, 시뮬레이션에서 강화학습으로 팔을 목표 지점까지 움직이게 하고 그 정책을 실제 로봇팔에서 돌려 봅니다. 마지막에는 사람이 조종한 시범을 모아 로봇이 그 동작을 따라 하도록 모방학습을 합니다.
 
-<p align="center"><img src="images/reach-8-goals.gif" alt="시뮬레이션에서 학습한 Reach 정책이 목표점 8개를 차례로 찾아가는 장면" width="480"><br><sub>시뮬레이션에서 학습한 Reach 정책이 목표점 8개를 차례로 찾아가는 장면 (2배속)</sub></p>
+<table>
+<tr>
+<td width="50%"><img src="images/reach-8-goals.gif" alt="시뮬레이션에서 학습한 Reach 정책이 목표점 8개를 차례로 찾아가는 장면" width="370"></td>
+<td width="50%"><img src="images/cup-pick-teleop.gif" alt="실물 SO-101 손목 카메라에 찍힌 원격조작 컵 집기 장면" width="370"></td>
+</tr>
+<tr>
+<td><sub>시뮬레이션에서 학습한 Reach 정책이 목표점 8개를 차례로 찾아가는 장면 (2배속)</sub></td>
+<td><sub>실물 SO-101을 원격조작해 컵 집기 시범 데이터를 모으는 장면 (손목 카메라, 출처 <a href="https://huggingface.co/datasets/SNU-SHAPE/study.26-2">SNU-SHAPE/study.26-2</a>)</sub></td>
+</tr>
+</table>
 
 **[공동 시연 데이터 (Hugging Face)](https://huggingface.co/datasets/SNU-SHAPE/study.26-2)** · **[Reach 과제 자료](materials/reach.md)** · **[학습 곡선 읽기 코드](scripts/check_reach.py)**
 
