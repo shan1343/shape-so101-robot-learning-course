@@ -54,12 +54,6 @@
 <td><sub>시뮬레이터에 올린 SO-101과 Reach 과제 환경</sub></td>
 <td><sub>학습한 정책이 빨간 점까지 팔을 움직이는 장면</sub></td>
 </tr>
-<tr>
-<td colspan="2"><img src="images/04-demonstration-gripper.png" alt="시범 수집" width="60%"></td>
-</tr>
-<tr>
-<td colspan="2"><sub>원격조작으로 컵 집기 시범을 모을 때 손목 카메라에 찍힌 장면. 이 시범으로 모방학습 정책을 학습합니다.</sub></td>
-</tr>
 </table>
 
 ## 직접 돌려 보기
