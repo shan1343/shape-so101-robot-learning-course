@@ -53,6 +53,16 @@
 </tr>
 </table>
 
+## 직접 돌려 보기
+
+```sh
+git clone https://github.com/shan1343/shape-so101-robot-learning-course.git
+cd shape-so101-robot-learning-course
+python scripts/check_reach.py
+```
+
+Reach 학습 기록에서 수업 때 함께 읽은 두 평가 시점의 성공률을 출력합니다. 추가 패키지는 필요하지 않습니다.
+
 ## 실습 전 확인할 것
 
 - 다른 로봇의 보정 파일을 복사해 쓰지 않습니다.
