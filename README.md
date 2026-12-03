@@ -9,7 +9,7 @@
 </tr>
 <tr>
 <td><sub>시뮬레이션에서 학습한 Reach 정책이 목표점 8개를 차례로 찾아가는 장면 (2배속)</sub></td>
-<td><sub>실물 SO-101을 원격조작해 컵 집기 시범 데이터를 모으는 장면 (손목 카메라, 출처 <a href="https://huggingface.co/datasets/SNU-SHAPE/study.26-2">SNU-SHAPE/study.26-2</a>)</sub></td>
+<td><sub>실물 SO-101을 원격조작해 컵 집기 시범 데이터를 모으는 장면 (손목 카메라)</sub></td>
 </tr>
 </table>
 
@@ -71,7 +71,3 @@ Reach 학습 기록에서 수업 때 함께 읽은 두 평가 시점의 성공�
 - 다른 로봇의 보정 파일을 복사해 쓰지 않습니다.
 - 토큰을 파일이나 로그에 남기지 않습니다.
 - 시범을 모을 때는 조마다 다른 세션 이름을 씁니다.
-
-## 자료 출처
-
-공동 시연 데이터는 SHAPE 교육팀이 Hugging Face에 공개한 [study.26-2](https://huggingface.co/datasets/SNU-SHAPE/study.26-2)에 있습니다. 문서 구성은 [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero)(MIT)를 참고했습니다.
